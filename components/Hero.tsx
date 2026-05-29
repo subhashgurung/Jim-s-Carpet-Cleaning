@@ -53,12 +53,12 @@ export function Hero({
         </div>
       )}
 
-      <div className="relative mx-auto max-w-6xl px-6 py-24">
-        <div className={`max-w-2xl ${showImage ? "rounded-2xl bg-white/90 p-8 shadow-lg backdrop-blur-sm md:p-10" : ""}`}>
+      <div className="relative mx-auto flex w-full max-w-6xl justify-center px-6 py-24 lg:justify-end lg:pr-24">
+        <div className={`max-w-lg ${showImage ? "rounded-2xl bg-white/90 p-6 shadow-lg backdrop-blur-sm md:p-8" : ""}`}>
           {/* Accent line */}
-          <div className="line-accent mb-8 animate-fade-in-up" />
+          <div className="line-accent mb-6 animate-fade-in-up" />
 
-          <h1 className="animate-fade-in-up font-heading text-4xl font-bold leading-tight tracking-tight text-gray-900 sm:text-5xl lg:text-6xl">
+          <h1 className="animate-fade-in-up font-heading text-3xl font-bold leading-tight tracking-tight text-gray-900 sm:text-4xl lg:text-5xl">
             {heading}
           </h1>
 
